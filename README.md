@@ -72,6 +72,8 @@ The inactive user is there mainly so the access checks are easier to demonstrate
 
 ## Setup
 
+This repo includes a `.python-version` file pinned to `3.11` so local/dev and hosted builds stay on the intended runtime.
+
 Create a virtual environment if you want, then install requirements:
 
 ```bash
